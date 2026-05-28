@@ -184,55 +184,6 @@ Inspired by decentralized agent frameworks
 Note: This is a reference implementation. For production use, add proper authentication, rate limiting, and HTTPS termination.
 
 text
-
-## Steps to save and push this README:
-
-### 1. Save the README to your local machine
-
-```bash
-cd /home/debbol/nanda_resolver
-
-# Create/overwrite README.md with the content above
-cat > README.md << 'EOF'
-[PASTE THE ENTIRE README CONTENT ABOVE HERE]
-EOF
-Or use a text editor:
-
-bash
-nano README.md
-# Copy-paste the content, then Ctrl+X, Y, Enter
-2. Check current git status
-bash
-git status
-3. Add the README file
-bash
-git add README.md
-4. Commit the changes
-bash
-git commit -m "Add comprehensive README documentation"
-5. Push to GitHub
-bash
-git push origin main
-Complete one-line commands to do everything:
-If you want to do it all at once:
-
-bash
-cd /home/debbol/nanda_resolver && \
-git add README.md && \
-git commit -m "Add comprehensive README documentation" && \
-git push origin main
-Verify the push:
-bash
-# Check that README was uploaded
-git log --oneline -1
-
-# Or visit in browser
-echo "https://github.com/debbol/nanda_resolver/blob/main/README.md"
-Optional: Create a LICENSE file too
-bash
-cat > LICENSE << 'EOF'
-MIT License
-
 Copyright (c) 2026 debbol
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
