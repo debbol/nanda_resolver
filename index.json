@@ -1,0 +1,31 @@
+{
+  "index_name": "nanda_agent_index",
+  "version": "1.0",
+  "created_at": "2026-05-27T11:47:47Z",
+  "agents": [
+    {
+      "agent_name": "weather.acme.internal",
+      "agent_id": "did:key:2DaYyWzCSYfuiFTXzozP9xHboiF7HBTYng4yFSRMBwY4Kx",
+      "facts_url": "http://localhost:8081/weather.json",
+      "resolver_url": "http://localhost:8080/resolve",
+      "ttl": 300,
+      "signature": "LOZYLyaHsZUOGKcITyDQVRGtuTUY7EGinV65cFbLn7XQVWVOapPuce2UrLhHzRtHw1KiW5eaajKxLD43IdaoCw=="
+    },
+    {
+      "agent_name": "translate.global",
+      "agent_id": "did:key:2Ddx96eLc8UAedaTQWGGqWLv2HLvXA5A4XxrhjJC4knjiU",
+      "facts_url": "http://localhost:8081/translate.json",
+      "resolver_url": "http://localhost:8080/resolve",
+      "ttl": 600,
+      "signature": "k3CjoCArct8x5wm5ql0VX5qIJCeFPMzhQ9iugXyyfIY4zJGsFOsFOuhGa1gbOvo2Ltb6Oq38x2yOAf+7oBD5BQ=="
+    },
+    {
+      "agent_name": "email.nanda.internal",
+      "agent_id": "did:key:2DcHG5Y3JhgK5JavsKUoxF558FeUMiGWTHTneEFtP6i4er",
+      "facts_url": "http://localhost:8081/email.json",
+      "resolver_url": "http://localhost:8080/resolve",
+      "ttl": 3600,
+      "signature": "LvGeumYlcYLlVdrL7CVKnwO4jPBmU0NIeRbIz9wXKXilEYdGjcbIxqngyaR7V/zLsd2/Bt/K7rP2esjeuTwPBg=="
+    }
+  ]
+}

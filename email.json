@@ -1,0 +1,38 @@
+{
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1"
+  ],
+  "id": "urn:uuid:email_nanda_internal",
+  "type": [
+    "VerifiableCredential",
+    "NANDAgentFacts"
+  ],
+  "issuer": "did:key:2DcHG5Y3JhgK5JavsKUoxF558FeUMiGWTHTneEFtP6i4er",
+  "issuanceDate": "2026-05-27T11:47:55Z",
+  "validUntil": "2026-05-28T11:47:55Z",
+  "credentialSubject": {
+    "agent_name": "email.nanda.internal",
+    "capabilities": [
+      "send_email",
+      "check_status",
+      "get_quota"
+    ],
+    "endpoints": [
+      {
+        "priority": 1,
+        "url": "https://email-api.acme.com/v1/send",
+        "protocol": "REST",
+        "region": "us-east"
+      }
+    ],
+    "owner": "acme_email_services"
+  },
+  "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-2022",
+    "created": "2026-05-27T11:47:55Z",
+    "verificationMethod": "did:key:2DcHG5Y3JhgK5JavsKUoxF558FeUMiGWTHTneEFtP6i4er#key-1",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "5T6uHC66VhdeeDfqmfUDKCo5oXDjbax5LTEGEYTBLNojF6Pkk1nAvoqjvN7q8bDaFzvdGmW6Z877nJ5HyfzghWKB"
+  }
+}

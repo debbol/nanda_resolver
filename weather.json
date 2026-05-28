@@ -1,0 +1,44 @@
+{
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1"
+  ],
+  "id": "urn:uuid:weather_acme_internal",
+  "type": [
+    "VerifiableCredential",
+    "NANDAgentFacts"
+  ],
+  "issuer": "did:key:2DaYyWzCSYfuiFTXzozP9xHboiF7HBTYng4yFSRMBwY4Kx",
+  "issuanceDate": "2026-05-27T11:47:55Z",
+  "validUntil": "2026-05-28T11:47:55Z",
+  "credentialSubject": {
+    "agent_name": "weather.acme.internal",
+    "capabilities": [
+      "get_current_weather",
+      "forecast_7day",
+      "weather_alerts"
+    ],
+    "endpoints": [
+      {
+        "priority": 1,
+        "url": "https://api.weather.gov/v1/current",
+        "protocol": "REST",
+        "region": "us-east"
+      },
+      {
+        "priority": 2,
+        "url": "https://api.weather-backup.com/v1/current",
+        "protocol": "REST",
+        "region": "eu-west"
+      }
+    ],
+    "owner": "acme_weather_dept"
+  },
+  "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-2022",
+    "created": "2026-05-27T11:47:55Z",
+    "verificationMethod": "did:key:2DaYyWzCSYfuiFTXzozP9xHboiF7HBTYng4yFSRMBwY4Kx#key-1",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "259NQf1ZPLDabVFyCfgSQDGbNUb7FzbnpGAiijpYyw4EB9rECAMPUXfX9ezFEtGxqB9psjGRMJgyJuDvhTyMwmji"
+  }
+}

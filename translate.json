@@ -1,0 +1,38 @@
+{
+  "@context": [
+    "https://www.w3.org/2018/credentials/v1"
+  ],
+  "id": "urn:uuid:translate_global",
+  "type": [
+    "VerifiableCredential",
+    "NANDAgentFacts"
+  ],
+  "issuer": "did:key:2Ddx96eLc8UAedaTQWGGqWLv2HLvXA5A4XxrhjJC4knjiU",
+  "issuanceDate": "2026-05-27T11:47:55Z",
+  "validUntil": "2026-05-28T11:47:55Z",
+  "credentialSubject": {
+    "agent_name": "translate.global",
+    "capabilities": [
+      "translate_text",
+      "detect_language",
+      "batch_translate"
+    ],
+    "endpoints": [
+      {
+        "priority": 1,
+        "url": "https://api.translate.com/v2/translate",
+        "protocol": "gRPC",
+        "region": "global"
+      }
+    ],
+    "owner": "acme_translation"
+  },
+  "proof": {
+    "type": "DataIntegrityProof",
+    "cryptosuite": "eddsa-2022",
+    "created": "2026-05-27T11:47:55Z",
+    "verificationMethod": "did:key:2Ddx96eLc8UAedaTQWGGqWLv2HLvXA5A4XxrhjJC4knjiU#key-1",
+    "proofPurpose": "assertionMethod",
+    "proofValue": "65TPmYfNXVC6KWYYnxKZaGZNTMqqhRh3oasAGyH5D6gMHuQnoDJ5v5vfyVS9PeKLGn2tmbJaChkp4fyEMrWuhsU1"
+  }
+}
